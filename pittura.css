@@ -1,0 +1,58 @@
+#corpo{
+    background-color: #F0E4CC;
+}
+#titolo{
+    background-color: #35121C;
+    border:solid #35121C 5px;
+}
+#h6{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:14px;
+    color:#B08A45;
+    position:relative;
+    left:20px;
+}
+#h1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:#B08A45;
+    font-size: 300%;
+    position:relative;
+    justify-self:center;
+}
+#h3{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:#B08A45;
+    position:relative;
+    justify-self:center;
+    font-style:italic;
+    position:relative;
+    top:-15px;
+}
+#caratteristiche{
+    background-color: #D8C39C;
+    border:solid #D8C39C;
+    border-radius:10px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:#35121C;
+    position:relative;
+    top:15px;
+}
+#d_caratteristiche{
+    position:relative;
+    left:15px;
+}
+#img0{
+    position:relative;
+    width:450px;
+    top:40px;
+    left:20px;
+    float:left;
+}
+#dipinto0{
+    text-align:justify;
+    margin-top:100px;
+    margin-left:500px;
+    color:#35121C;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    width: 720px;
+}
