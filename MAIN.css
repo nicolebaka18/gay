@@ -54,3 +54,23 @@
 } .button4:hover{
     transform:scale(1.2);
 }
+#sezione1{
+    background-color: #D8C39C;
+    border:solid #D8C39C;
+    border-radius:10px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:#35121C;
+    position:relative;
+    top:15px;
+}
+#testo1{
+    position:relative;
+    left:15px;
+}
+#sezione2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:#35121C;
+    position:relative;
+    top:15px;
+    left:15px;
+}
