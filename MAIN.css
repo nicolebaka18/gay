@@ -1,76 +1,122 @@
-#body{
-    background-color:#F0E4CC;
+#body {
+    background-color: #F0E4CC;
 }
-#sezione0{
+#sezione0 {
     background-color: #35121C;
-    border:solid 30px #35121C;
+    border: solid 30px #35121C;
 }
-#home{
+#home {
     font-family: 'Times New Roman', Times, serif;
-    font-size:14px;
-    color:#B08A45;
-    position:relative;
-    left:3px;
-    top:-25px;
+    font-size: 14px;
+    color: #B08A45;
+    position: relative;
+    left: 3px;
+    top: -25px;
 }
-#h1{
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    color:#B08A45;
+#h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #B08A45;
     font-size: 300%;
-    position:relative;
-    justify-self:center;
+    position: relative;
+    justify-self: center;
+    text-align: center;
 }
-#hr1{
-    color:#B08A45;
-    border:solid #B08A45 2px;
-    position:relative;
-    top:-15px;
+#hr1 {
+    color: #B08A45;
+    border: solid #B08A45 2px;
+    position: relative;
+    top: -15px;
 }
-#hr2{
-    color:#B08A45;
+#hr2 {
+    color: #B08A45;
     border-width: 2px;
     border-color: #B08A45;
-    border-style:solid;
-    position:relative;
-    top:15px;
+    border-style: solid;
+    position: relative;
+    top: 15px;
 }
-.button1{
-    transition:0.5s;
-} .button1:hover{
-    transform:scale(1.2);
+#button1 {
+    transition: 0.5s;
+    left: 275px;
+    font-weight: bold;
+    color: #B08A45;
+    background-color: #35121C;
+    border-radius: 100000px;
+    border:solid #B08A45;
+    border-width: 3px;
+    position: relative;
+    width: 150px;
+    height: 50px;
+
 }
-.button2{
-    transition:0.5s;
-} .button2:hover{
-    transform:scale(1.2);
+#button1:hover {
+    transform: scale(1.2);
 }
-.button3{
-    transition:0.5s;
-} .button3:hover{
-    transform:scale(1.2);
+#button2 {
+    left: 325px;
+    font-weight: bold;
+    color: #B08A45;
+    background-color: #35121C;
+    border-radius: 100000px;
+    border:solid #B08A45;
+    border-width: 3px;
+    position: relative;
+    width: 150px;
+    height: 50px;
+    transition: 0.5s;
 }
-.button4{
-    transition:0.5s;
-} .button4:hover{
-    transform:scale(1.2);
+#button2:hover {
+    transform: scale(1.2);
 }
-#sezione1{
+#button3 {
+    left: 375px;
+    font-weight: bold;
+    color: #B08A45;
+    background-color: #35121C;
+    border-radius: 100000px;
+    border:solid #B08A45;
+    border-width: 3px;
+    position: relative;
+    width: 150px;
+    height: 50px;
+    transition: 0.5s;
+}
+#button3:hover {
+    transform: scale(1.2);
+}
+#button4 {
+    left: 425px;
+    font-weight: bold;
+    color: #B08A45;
+    background-color: #35121C;
+    border-radius: 100000px;
+    border:solid #B08A45;
+    border-width: 3px;
+    position: relative;
+    width: 150px;
+    height: 50px;
+    transition: 0.5s;
+}
+#button4:hover {
+    transform: scale(1.2);
+}
+#sezione1 {
     background-color: #D8C39C;
-    border:solid #D8C39C;
-    border-radius:10px;
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    color:#35121C;
-    position:relative;
-    top:15px;
+    border: solid #D8C39C;
+    border-radius: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #35121C;
+    position: relative;
+    top: 15px;
 }
-#testo1{
-    position:relative;
-    left:15px;
+#testo1 {
+    position: relative;
+    left: 15px;
 }
-#sezione2{
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    color:#35121C;
-    position:relative;
-    top:15px;
-    left:15px;
+#sezione2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #35121C;
+    position: relative;
+    top: 15px;
+    left: 15px;
 }
