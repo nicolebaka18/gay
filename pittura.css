@@ -18,6 +18,7 @@
     font-size: 300%;
     position:relative;
     justify-self:center;
+    text-align: center;
 }
 #h3{
     font-family:Georgia, 'Times New Roman', Times, serif;
@@ -26,6 +27,7 @@
     justify-self:center;
     font-style:italic;
     position:relative;
+    text-align: center;
     top:-15px;
 }
 #caratteristiche{
