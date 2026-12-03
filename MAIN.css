@@ -35,9 +35,9 @@
     position: relative;
     top: 15px;
 }
-#button1 {
+.button {
     transition: 0.5s;
-    left: 275px;
+    position: relative;
     font-weight: bold;
     color: #B08A45;
     background-color: #35121C;
@@ -47,59 +47,23 @@
     position: relative;
     width: 150px;
     height: 50px;
-
 }
-#button1:hover {
+.button:hover {
     transform: scale(1.2);
 }
-#button2 {
-    left: 325px;
-    font-weight: bold;
-    color: #B08A45;
-    background-color: #35121C;
-    border-radius: 100000px;
-    border:solid #B08A45;
-    border-width: 3px;
-    position: relative;
-    width: 150px;
-    height: 50px;
-    transition: 0.5s;
-}
-#button2:hover {
-    transform: scale(1.2);
-}
-#button3 {
-    left: 375px;
-    font-weight: bold;
-    color: #B08A45;
-    background-color: #35121C;
-    border-radius: 100000px;
-    border:solid #B08A45;
-    border-width: 3px;
-    position: relative;
-    width: 150px;
-    height: 50px;
-    transition: 0.5s;
-}
-#button3:hover {
-    transform: scale(1.2);
-}
-#button4 {
-    left: 425px;
-    font-weight: bold;
-    color: #B08A45;
-    background-color: #35121C;
-    border-radius: 100000px;
-    border:solid #B08A45;
-    border-width: 3px;
-    position: relative;
-    width: 150px;
-    height: 50px;
-    transition: 0.5s;
-}
-#button4:hover {
-    transform: scale(1.2);
-}
+#button1{
+    position:relative;
+    left:575px;
+}#button2{
+    position:relative;
+    left:600px;
+}#button3{
+    position:relative;
+    left:625px;
+}#button4{
+    position:relative;
+    left:650px;
+} 
 #sezione1 {
     background-color: #D8C39C;
     border: solid #D8C39C;
