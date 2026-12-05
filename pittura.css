@@ -65,6 +65,13 @@
     color: #35121C;
     font-weight: bold;
 }
+#h2_caravacc{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #35121C;
+    font-weight: bold;
+    position:relative;
+    top:25px;
+}
 #hr0{
     color: #35121C;
     border: solid #35121C 1px;
@@ -108,4 +115,85 @@
     margin-top:30px;
     color:#35121C;
     font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#hr2{
+    color: #35121C;
+    border: solid #35121C 1px;
+    margin:0;
+    position: relative;
+    top:20px;
+}
+#img3{
+    width:375px;
+    border-radius: 8px;
+    height:auto;
+}
+#dipinto3{
+    display:flex;
+    align-items: center;
+    gap:30px;
+    margin:10px;
+    position:relative;
+    margin-top:30px;
+    color:#35121C;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+#h2_carracci{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #35121C;
+    font-weight: bold;
+    position:relative;
+    top:25px;
+}
+#hr3{
+    color: #35121C;
+    border: solid #35121C 1px;
+    margin:0;
+    position: relative;
+    top:20px;
+}
+#img4{
+    width:375px;
+    border-radius: 8px;
+    height:auto;
+}
+#dipinto4{
+    display:flex;
+    align-items: center;
+    gap:30px;
+    margin:10px;
+    position:relative;
+    margin-top:30px;
+    color:#35121C;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#hr4{
+    color: #35121C;
+    border: solid #35121C 1px;
+    margin:0;
+    position: relative;
+    top:20px;
+}
+#img5{
+    width:375px;
+    border-radius: 8px;
+    height:auto;
+}
+#dipinto5{
+    display:flex;
+    align-items: center;
+    gap:30px;
+    margin:10px;
+    position:relative;
+    margin-top:30px;
+    color:#35121C;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#hr5{
+    color: #35121C;
+    border: solid #35121C 1px;
+    margin:0;
+    position: relative;
+    top:20px;
 }
