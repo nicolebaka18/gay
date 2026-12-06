@@ -21,3 +21,11 @@ contenitore.appendChild(button1);
 contenitore.appendChild(button2);
 contenitore.appendChild(button3);
 contenitore.appendChild(button4);
+
+function evidenzia(id){
+    let testo=document.getElementById(id);
+    testo.style.backgroundColor="#B08A45";
+    setTimeout(function(){
+        testo.style.backgroundColor="transparent";
+    }, 1000);
+}

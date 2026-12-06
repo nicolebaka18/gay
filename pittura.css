@@ -39,6 +39,8 @@
     padding:20px;
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #35121C;
+    position: relative;
+    top:10px;
 }
 #d_caratteristiche{
     position:relative;
