@@ -69,8 +69,10 @@
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #35121C;
     font-weight: bold;
-    position:relative;
-    top:25px;
+    font-size: 25px;
+    position: relative;
+    top:15px;
+    transition: background-color 0.5s ease;
 }
 #hr0{
     color: #35121C;
@@ -143,8 +145,10 @@
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #35121C;
     font-weight: bold;
-    position:relative;
-    top:25px;
+    font-size: 25px;
+    position: relative;
+    top:15px;
+    transition: background-color 0.5s ease;
 }
 #hr3{
     color: #35121C;
@@ -190,10 +194,56 @@
     color:#35121C;
     font-family:Georgia, 'Times New Roman', Times, serif;
 }
+#h2_dacortona{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #35121C;
+    font-weight: bold;
+    font-size: 25px;
+    position: relative;
+    top:15px;
+    transition: background-color 0.5s ease;
+}
 #hr5{
     color: #35121C;
     border: solid #35121C 1px;
     margin:0;
     position: relative;
     top:20px;
+}
+#img6{
+    width:375px;
+    border-radius: 8px;
+    height:auto;
+}
+#dipinto6{
+    display:flex;
+    align-items: center;
+    gap:30px;
+    margin:10px;
+    position:relative;
+    margin-top:30px;
+    color:#35121C;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#hr6{
+    color: #35121C;
+    border: solid #35121C 1px;
+    margin:0;
+    position: relative;
+    top:20px;
+}
+#img7{
+    width:375px;
+    border-radius: 8px;
+    height:auto;
+}
+#dipinto7{
+    display:flex;
+    align-items: center;
+    gap:30px;
+    margin:10px;
+    position:relative;
+    margin-top:30px;
+    color:#35121C;
+    font-family:Georgia, 'Times New Roman', Times, serif;
 }

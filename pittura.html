@@ -5,7 +5,7 @@
         <link href="pittura.css" rel="stylesheet">
     </head>
     <body id="corpo">
-        <script src="pittura.js" type="module"></script>
+        <script src="pittura.js"></script>
         <section id="titolo">
             <h6 id="h6">HOME/PITTURA</h6>
             <h1 id="h1">La Pittura barocca</h1>
@@ -25,19 +25,26 @@
         </section>
         <section id="galleria">
             <figure>
-                <img src="img\transparent-Photoroom (3).png">
+                <a href="#h2_caravacc" onclick="evidenzia('h2_caravacc')">
+                    <img src="img\transparent-Photoroom (3).png">
+                </a>
                 <figcaption>Caravaggio</figcaption>
             </figure>
             <figure>
-                <img src="img\transparent-Photoroom (4).png">
+                <a href="#h2_carracci" onclick="evidenzia('h2_carracci')">
+                    <img src="img\transparent-Photoroom (4).png">
+                </a>
                 <figcaption>Annibale Carracci</figcaption>
             </figure>
             <figure>
-                <img src="img\transparent-Photoroom (5).png">
+                <a href="#h2_dacortona" onclick="evidenzia('h2_dacortona')">
+                    <img src="img\transparent-Photoroom (5).png">
+                </a>
                 <figcaption>Pietro Da Cortona</figcaption>
             </figure>
+            
         </section>
-        <h2 id="h2_caravacc">Caravaggio</h2>
+        <span id="h2_caravacc">Caravaggio</span>
         <hr id="hr0">
         <section id="dipinto1">
             <img id="img1" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Canestra_di_frutta_%28Caravaggio%29.jpg/1280px-Canestra_di_frutta_%28Caravaggio%29.jpg?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=thumbnail">
@@ -69,7 +76,7 @@
             </div>
         </section>
 
-        <h2 id="h2_carracci">Annibale Carracci</h2>
+        <span id="h2_carracci">Annibale Carracci</span>
         <hr id="hr3">
         <section id="dipinto4">
             <img id="img4" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP9rv0tBsOA76whWuWu0sPTCbkuQzGvK8wbCp1obDwClO9IkcghWuR2rU&s=10">
@@ -90,8 +97,27 @@
                 <br><br>L'opera è caratterizzata dal realismo e dalla spontaneità della scena, che sembra quasi un'istantanea della vita quotidiana. Carracci si concentra sulla rappresentazione delle persone comuni e delle loro abitudini, senza idealizzarle, dando importanza anche ai gesti più semplici.</p>
             </div>
         </section>
-        <hr id="hr5">
         
-
+        <span id="h2_dacortona">Pietro Da Cortona</span>
+        <hr id="hr5">
+        <section id="dipinto6">
+            <img id="img6" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Pietro_da_Cortona_-_Il_Trionfo_di_Bacco_%281625%29.jpg?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled">
+            <div>
+                <h2>Il Trionfo di Bacco</h2>
+                <p>Il Trionfo di Bacco (1624) è un dipinto realizzato da Pietro da Cortona per il collezionista Marcello Sacchetti. L'opera è oggi conservata presso la Pinacoteca Capitolina di Roma.
+                <br><br>Il dipinto rappresenta il corteo trionfale del dio Bacco, divinità romana del vino e della fertilità, accompagnato da satiri, fauni, baccanti e Sileno. La scena è animata dalla presenza di numerosi personaggi e animali, tra cui leopardi, capre ed elefanti, che contribuiscono a creare un'atmosfera festosa e movimentata.
+                <br><br>L'opera è caratterizzata da una composizione ricca e dinamica, dalla vivacità dei colori e dal movimento delle figure, elementi tipici dello stile di Pietro da Cortona e della pittura barocca. Il soggetto mitologico permette all'artista di rappresentare una scena spettacolare, piena di energia e vitalità.</p>
+            </div>
+        </section>
+        <hr id="hr6">
+        <section id="dipinto7">
+            <img id="img7" src="https://www.artesvelata.it/wp-content/uploads/2020/10/Pietro-da-Cortona-Trionfo-della-Divina-Provvidenza-arte-svelata-2048x1327.jpg">
+            <div>
+                <h2>Trionfo della Divina Provvidenza</h2>
+                <p>La Volta di Palazzo Barberini, conosciuta come Trionfo della Divina Provvidenza (1632-1639), è un grande affresco realizzato da Pietro da Cortona nel salone principale di Palazzo Barberini, a Roma. Fu commissionato da papa Urbano VIII per celebrare la propria famiglia, i Barberini, e il suo potere.
+                <br><br>Al centro della composizione si trova la Divina Provvidenza, circondata da numerose figure allegoriche e personificazioni. La scena culmina con l'Immortalità che incorona lo stemma della famiglia Barberini, caratterizzato dalle tre api. L'intera volta è popolata da figure sospese nel cielo, personaggi mitologici e rappresentazioni simboliche delle virtù.
+                <br><br>L'affresco è uno dei massimi esempi della pittura barocca: attraverso una composizione grandiosa, colori vivaci e un forte illusionismo prospettico, Cortona crea l'impressione che il soffitto si apra verso un cielo infinito. Le figure sembrano uscire dai limiti architettonici, dando vita a uno spettacolo scenografico che celebra la gloria della famiglia Barberini e del papato.</p>
+            </div>
+        </section>
     </body>
 </html>
